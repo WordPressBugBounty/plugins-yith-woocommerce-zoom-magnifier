@@ -2,9 +2,9 @@
 
 Contributors: yithemes
 Tags: zoom, magnifier, slider, carousel, woocommerce
-Requires at least: 6.9
-Tested up to: 7.1
-Stable tag: 2.55.0
+Requires at least: 7.0
+Tested up to: 7.2
+Stable tag: 2.56.0
 Requires PHP: 8.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -79,6 +79,11 @@ YITH WooCommerce Product Gallery & Image Zoom will add a new tab called "Product
 You can report security bugs through the Patchstack Vulnerability Disclosure Program. The Patchstack team help validate, triage and handle any security vulnerabilities. [Report a security vulnerability.](https://patchstack.com/database/vdp/yith-woocommerce-zoom-magnifier)
 
 == Changelog ==
+
+= Version 2.56.0 - Released: December 01, 2026 =
+
+* New: support for WordPress 7.2
+* New: support for WooCommerce 11.4
 
 = Version 2.55.0 - Released: November 05, 2026 =
 
